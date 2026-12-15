@@ -51,15 +51,6 @@ npm start                         # Expo dev server: scan the QR code with Expo 
 
 On a real phone, point at your computer or the deployed POS: `EXPO_PUBLIC_POS_URL=http://<your-computer-ip>:5000 npm start`.
 
-### Without a POS
-
-`npm run mock-pos` starts a small stand-in POS on port 5055 with demo stock (sign in as `demo` / `demo`):
-
-```bash
-npm run mock-pos
-EXPO_PUBLIC_POS_URL=http://localhost:5055 npm run web
-```
-
 ### Web app and CORS
 
 Phones don't need anything extra. For the **web** version, the POS backend only accepts browsers from origins in its `FRONTEND_ORIGIN` setting, so add the address you host this web app on to that environment variable on the POS server (comma-separated). This is a setting, not a code change.
@@ -88,5 +79,4 @@ src/app/              screens (Expo Router)
   quotes/             quote list and quote items
 src/components/       UI kit, scanner, location picker
 src/lib/              POS client, sign-in, item queries, photo prep, today's activity
-scripts/mock-pos.mjs  stand-in POS for demos
 ```
