@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Evergreen Staff",
+    "slug": "evergreen-staff",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "scheme": "evergreenstaff",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.evergreentraders.staff",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Take photos of items and scan item tags.",
+        "NSPhotoLibraryUsageDescription": "Add item photos you already took."
+      }
+    },
+    "android": {
+      "package": "com.evergreentraders.staff",
+      "adaptiveIcon": { "backgroundColor": "#0B3D2E", "foregroundImage": "./assets/icon.png" },
+      "permissions": ["CAMERA"]
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/icon.png",
+      "name": "Evergreen Staff",
+      "themeColor": "#0B3D2E",
+      "backgroundColor": "#F4F6F3"
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-splash-screen", { "backgroundColor": "#0B3D2E", "image": "./assets/icon.png", "imageWidth": 96 }],
+      "expo-secure-store",
+      ["expo-camera", { "cameraPermission": "Take photos of items and scan item tags.", "recordAudioAndroid": false }],
+      ["expo-image-picker", { "photosPermission": "Add item photos you already took.", "cameraPermission": "Take photos of items and scan item tags." }],
+      "expo-font"
+    ],
+    "experiments": { "typedRoutes": false, "reactCompiler": true }
+  }
+}
